@@ -1,0 +1,105 @@
+{
+    "Orphapacket": {
+        "ORPHApacketId": "79181",
+        "creationDate": "2026-12-04 07:04:52",
+        "version": "1.14 [2026-11-03]",
+        "copyright": "Orphanet (c) 2026",
+        "ORPHAcode": "79181",
+        "Label": "Disorder of histidine metabolism",
+        "DisorderGroup": "Group of disorders",
+        "Synonyms": "neant",
+        "ExternalReferences": [
+            {
+                "ExternalReference": {
+                    "Source": "ICD-11",
+                    "Reference": "5C50.2",
+                    "DisorderMappingRelation": "E (Exact mapping: the two concepts are equivalent)",
+                    "DisorderMappingValidationStatus": "Validated",
+                    "DisorderMappingICDRelation": "Specific code (ICD-10/ICD-11: ORPHAcode has its own code in the targeted terminology)",
+                    "DisorderMappingICDRefExtCode": "null",
+                    "DisorderMappingICDRefUrl": "https://icd.who.int/browse/latest-release/mms/en#543162269",
+                    "DisorderMappingICD11RefUri": "543162269"
+                }
+            }
+        ],
+        "TextSections": "neant",
+        "Genes": {
+            "Genes": []
+        },
+        "Parents": [
+            {
+                "Parent": [
+                    {
+                        "ORPHAcode": "79062",
+                        "Label": "Disorder of amino acid and other organic acid metabolism"
+                    }
+                ]
+            }
+        ],
+        "Children": [
+            {
+                "Child": {
+                    "Label": "Histidinemia",
+                    "ORPHAcode": "2157",
+                    "Genes": [
+                        {
+                            "Gene": {
+                                "Symbol": "HAL",
+                                "OrphaNumber": "122361",
+                                "Name": "histidine ammonia-lyase",
+                                "Synonyms": [],
+                                "Type": "gene with protein product",
+                                "DisorderGeneAssociationType": "Disease-causing germline mutation(s) in",
+                                "ExternalReferences": [
+                                    {
+                                        "Source": "HGNC",
+                                        "Reference": "4806"
+                                    }
+                                ],
+                                "DisorderGeneAssociationStatus": "Assessed"
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "Child": {
+                    "Label": "Urocanic aciduria",
+                    "ORPHAcode": "210128",
+                    "Genes": [
+                        {
+                            "Gene": {
+                                "Symbol": "UROC1",
+                                "OrphaNumber": "212917",
+                                "Name": "urocanate hydratase 1",
+                                "Synonyms": [
+                                    "FLJ31300",
+                                    "urocanase 1",
+                                    "HMFN0320"
+                                ],
+                                "Type": "gene with protein product",
+                                "DisorderGeneAssociationType": "Disease-causing germline mutation(s) in",
+                                "ExternalReferences": [
+                                    {
+                                        "Source": "HGNC",
+                                        "Reference": "26444"
+                                    }
+                                ],
+                                "DisorderGeneAssociationStatus": "Assessed"
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "Child": {
+                    "Label": "Histidinuria-renal tubular defect syndrome",
+                    "ORPHAcode": "2158",
+                    "Genes": {
+                        "Genes": "neant"
+                    }
+                }
+            }
+        ]
+    }
+}

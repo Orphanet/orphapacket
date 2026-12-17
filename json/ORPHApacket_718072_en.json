@@ -1,0 +1,103 @@
+{
+    "Orphapacket": {
+        "ORPHApacketId": "718072",
+        "creationDate": "2026-12-04 07:04:52",
+        "version": "1.14 [2026-11-03]",
+        "copyright": "Orphanet (c) 2026",
+        "ORPHAcode": "718072",
+        "Label": "Combined immunodeficiency with low CD8 and normal CD4",
+        "DisorderGroup": "Group of disorders",
+        "Synonyms": [
+            {
+                "Synonym": "CID with low CD8 and normal CD4"
+            }
+        ],
+        "ExternalReferences": [
+            {
+                "ExternalReference": {
+                    "Source": "ICD-10",
+                    "Reference": "D81.8",
+                    "DisorderMappingRelation": "NTBT (ORPHAcode is narrower than the targeted code used to represent it)",
+                    "DisorderMappingValidationStatus": "Validated",
+                    "DisorderMappingICDRelation": "Attributed code (ICD-10/ICD-11: The targeted code is assigned by Orphanet)",
+                    "DisorderMappingICDRefExtCode": "null",
+                    "DisorderMappingICDRefUrl": "null",
+                    "DisorderMappingICD11RefUri": "null"
+                }
+            }
+        ],
+        "TextSections": "neant",
+        "Genes": {
+            "Genes": []
+        },
+        "Parents": [
+            {
+                "Parent": [
+                    {
+                        "ORPHAcode": "480549",
+                        "Label": "Non-severe combined immunodeficiency"
+                    }
+                ]
+            }
+        ],
+        "Children": [
+            {
+                "Child": {
+                    "Label": "Combined immunodeficiency due to ZAP70 deficiency",
+                    "ORPHAcode": "911",
+                    "Genes": [
+                        {
+                            "Gene": {
+                                "Symbol": "ZAP70",
+                                "OrphaNumber": "120579",
+                                "Name": "zeta chain of T-cell receptor associated protein kinase 70",
+                                "Synonyms": [
+                                    "ZAP-70",
+                                    "STD",
+                                    "tyrosine-protein kinase ZAP-70"
+                                ],
+                                "Type": "gene with protein product",
+                                "DisorderGeneAssociationType": "Disease-causing germline mutation(s) in",
+                                "ExternalReferences": [
+                                    {
+                                        "Source": "HGNC",
+                                        "Reference": "12858"
+                                    }
+                                ],
+                                "DisorderGeneAssociationStatus": "Assessed"
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "Child": {
+                    "Label": "Susceptibility to respiratory infections associated with CD8alpha chain mutation",
+                    "ORPHAcode": "169085",
+                    "Genes": [
+                        {
+                            "Gene": {
+                                "Symbol": "CD8A",
+                                "OrphaNumber": "221184",
+                                "Name": "CD8 subunit alpha",
+                                "Synonyms": [
+                                    "p32",
+                                    "CD8alpha"
+                                ],
+                                "Type": "gene with protein product",
+                                "DisorderGeneAssociationType": "Disease-causing germline mutation(s) in",
+                                "ExternalReferences": [
+                                    {
+                                        "Source": "HGNC",
+                                        "Reference": "1706"
+                                    }
+                                ],
+                                "DisorderGeneAssociationStatus": "Assessed"
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+}
